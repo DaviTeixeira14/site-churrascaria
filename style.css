@@ -1,0 +1,243 @@
+*{
+    box-sizing: border-box;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* === ANIMAÇÃO DE BRASAS NA PÁGINA INTEIRA === */
+.brasas-pagina {
+    position: fixed;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+nav,
+.item-baner h1,
+.item-baner h2,
+.chefe-titulo,
+.card,
+.catalogo h1,
+.comidas,
+.avaliacoes {
+    position: relative;
+    z-index: 3;
+}
+
+.brasas-pagina::before,
+.brasas-pagina::after {
+    content: "";
+    position: absolute;
+    inset: -20% 0 0 0;
+    background-image:
+        radial-gradient(3px 3px at 8% 85%, #ff9e00 98%, transparent),
+        radial-gradient(2px 2px at 18% 45%, #E85D04 98%, transparent),
+        radial-gradient(3.5px 3.5px at 29% 92%, #ff6d00 98%, transparent),
+        radial-gradient(2.5px 2.5px at 41% 60%, #ffb703 98%, transparent),
+        radial-gradient(3px 3px at 53% 88%, #E85D04 98%, transparent),
+        radial-gradient(2px 2px at 66% 35%, #ff9e00 98%, transparent),
+        radial-gradient(4px 4px at 77% 78%, #ff6d00 98%, transparent),
+        radial-gradient(2.5px 2.5px at 88% 95%, #ffb703 98%, transparent),
+        radial-gradient(3px 3px at 95% 50%, #E85D04 98%, transparent);
+    background-repeat: no-repeat;
+    animation: brasasSubindo 9s linear infinite;
+}
+
+.brasas-pagina::after {
+    animation-delay: -4.5s;
+    transform: scaleX(-1);
+    opacity: 0.7;
+}
+
+@keyframes brasasSubindo {
+    0% {
+        transform: translateY(30vh) translateX(0);
+        opacity: 0;
+    }
+    15% {
+        opacity: 0.85;
+    }
+    50% {
+        transform: translateY(-25vh) translateX(14px);
+    }
+    85% {
+        opacity: 0.65;
+    }
+    100% {
+        transform: translateY(-85vh) translateX(-12px);
+        opacity: 0;
+    }
+}
+
+header{
+    background-color: #0D0A09;
+    padding: 10px;
+}
+
+.aba-de-navegação{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+body, button, p, a {
+    font-family: 'Montserrat', sans-serif;
+}
+
+h1, h2, .title, .card-titulo {
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase; 
+    letter-spacing: 1px;
+}
+
+.titulo-nav-bar{
+    font-size: 15px;
+    color: #E85D04;
+    font-weight: bold;
+}
+
+nav ,a{
+    color: #F5F3F0;
+}
+
+.login ,.entrar{
+    padding: 5px;
+    border-radius: 5px;
+    background-color: #E85D04;
+    border: none;
+    color: #F5F3F0;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.item-baner{
+    background: linear-gradient(to bottom, #1A120E, #3E2A21);
+    padding: 160px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.item-baner h1{
+    font-size: 10rem;
+    color: #F5F3F0;
+}
+
+.item-baner h2{
+    font-size: 8rem;
+    color: #E85D04;
+}
+
+.chefes{
+    background: linear-gradient(to bottom, #1A120E, #231914);
+}
+
+.chefe-titulo{
+    text-align: center;
+}
+
+main{
+    background-color: #1A120E;
+}
+
+.chefe-titulo h1{
+    margin: 10px;
+    font-size: 3rem;
+    color: #E85D04;
+    margin-top: 30px;
+    margin-bottom: 75px;
+}
+
+.card img{
+    height: 75%;
+    width: 100%;
+    border-radius: 15px 15px 0 0 ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.card{
+    height: 550px;
+    width: 450px;
+    background: linear-gradient(to top, #0D0A09, #231914);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    padding-bottom: 40px;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 16px 38px rgba(232, 93, 4, 0.45);
+    transform: translateY(-4px);
+}
+
+.chefe-card{
+    display: flex;
+    margin: 50px;
+    justify-content:space-evenly;
+    gap: 40px;
+}
+
+.card h1{
+    color: #B8ACA6;
+    margin-top: 25px;
+    margin-bottom: 30px;
+}
+
+.card p{
+    color: #F5F3F0;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.catalogo {
+    padding: 50px;
+    background: linear-gradient(to bottom, #231914, #3a261c);
+}
+
+.catalogo h1{
+    color: #E85D04;
+    font-size: 3rem;
+    margin-left: 50px;
+    margin-bottom: 50px;
+}
+
+.pratos img{
+    height: 70%;
+    width: 100%;
+    border-radius: 15px 15px 0 0 ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.pratos{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.comidas{
+    width: 330px;
+    height: 350px;
+    background-color: #1A120E;
+    border-radius: 15px;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+     box-shadow: 0 14px 28px 0.5px #231914;
+}
+
+.comidas:hover{
+    box-shadow: 0 16px 38px rgba(232, 93, 4, 0.45);
+    transform: translateY(-4px);
+}
+
+.comidas h2, h3{
+    color: #B8ACA6;
+    text-align: center;
+}
