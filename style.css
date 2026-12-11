@@ -536,7 +536,14 @@ main{
     }
 }
 
+@keyframes animação {
+    from{
+        top: 100%;
+        opacity: 0;
+        transform: translateY(50px);
+    }
+}
 
-
-
-
+.item-baner h1, .item-baner h2{
+    animation: animação 2s ease-in-out 1;
+}
