@@ -14,6 +14,7 @@
     overflow: hidden;
 }
 
+/* Mantém os textos, links e cards acima das brasas */
 nav,
 .item-baner h1,
 .item-baner h2,
@@ -152,30 +153,29 @@ main{
 }
 
 .card img{
-    height: 75%;
+    height: 64.5%;
     width: 100%;
-    border-radius: 15px 15px 0 0 ;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    object-fit: cover;
 }
 
 .card{
     height: 550px;
-    width: 450px;
+    width: 385px;
     background: linear-gradient(to top, #0D0A09, #231914);
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    border-radius: 15px;
     padding-bottom: 40px;
-    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    transition: box-shadow 0.3s ease, transform 0.5s ease;
+    text-align: center;
+    
 }
 
 .card:hover {
     box-shadow: 0 16px 38px rgba(232, 93, 4, 0.45);
     transform: translateY(-4px);
+    border: 1px solid #ff6d00;
 }
 
 .chefe-card{
@@ -197,47 +197,346 @@ main{
     margin-bottom: 30px;
 }
 
-.catalogo {
-    padding: 50px;
-    background: linear-gradient(to bottom, #231914, #3a261c);
+.amostras{
+    background: linear-gradient(to bottom, #1A120E, #2d1f19);
 }
 
-.catalogo h1{
-    color: #E85D04;
+.amostras h1{
     font-size: 3rem;
-    margin-left: 50px;
-    margin-bottom: 50px;
+    text-align: center;
+    color: #E85D04;
+    margin-top: 120px;
 }
 
-.pratos img{
-    height: 70%;
+.amostras h2{
+    text-align: center;
+    color: #F5F3F0;
+    font-size: 2.2rem;
+    margin-top: 30px;
+}
+
+.card-destaques img{
     width: 100%;
-    border-radius: 15px 15px 0 0 ;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    height: 60%;
+    position: relative;
+    height: 220px;
+    overflow: hidden;
+    object-fit: cover;
 }
 
-.pratos{
+.destaques{
     display: flex;
     align-items: center;
     justify-content: space-evenly;
-}
-.comidas{
-    width: 330px;
-    height: 350px;
-    background-color: #1A120E;
-    border-radius: 15px;
-    transition: box-shadow 0.3s ease, transform 0.3s ease;
-     box-shadow: 0 14px 28px 0.5px #231914;
+    flex-direction: row;
+    margin-top: 100px;
 }
 
-.comidas:hover{
+.card-destaques{
+    text-align: center;
+    height: 430px;
+    width: 370px;
+    background: linear-gradient(to bottom, #1A120E, #0f0a08);
+    transition: box-shadow 0.3s, transform 0.5s ease;
+    box-shadow: 0 7px 15px 10px #231914;
+}
+
+.card-destaques:hover{
     box-shadow: 0 16px 38px rgba(232, 93, 4, 0.45);
     transform: translateY(-4px);
+    border: 1px solid #ff6d00;
 }
 
-.comidas h2, h3{
-    color: #B8ACA6;
+.destaques-title{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 30px;
+    margin-right: 30px;
+    align-items: center;
+}
+
+.destaques-title h3{
+    margin-top: 30px;
+    color: #b88d77;
+    font-size: 1.2rem;
+}
+
+.trocar-a-cor{
+     margin-top: 30px;
+    color: #ffb703;
+    font-size: 1.1rem;
+}
+
+.card-destaques p{
+    color: #F5F3F0;
+    text-align: center;
+    margin: 15px;
+    margin-top: 30px;
+}
+
+.amostras button{
+    background-color: #E85D04;
+    color: #F5F3F0;
+    padding: 15px;
+    border: none;
+    border-radius: 15px;
+    margin-bottom: 70px;
+    margin-top: 70px;
+    transition: transform 0.5s, box-shadow 0.5s ease;
+    cursor: pointer;
+}
+
+.amostras button:hover{
+    transform: scale(1.05);
+    box-shadow: #ff9e00;
+}
+
+.botao{
     text-align: center;
 }
+
+.titulo-avaliações h1{
+    color: #E85D04;
+    margin-top: 70px;
+    font-size: 3rem;
+    text-align: center;
+}
+
+.avaliacoes-gulosas {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 24px;
+    max-width: 1150px;
+    margin: 50px auto 0;
+    padding: 0 20px 80px;
+    align-items: stretch;
+}
+
+.card-avaliacoes {
+    width: 100%;
+    min-height: 350px;
+    height: auto;
+    padding: 28px;
+    border-radius: 14px;
+    background: linear-gradient(to right, #0D0A09, #18100d);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+    transition: transform 0.8s, box-shadow 0.5s ease ;
+}
+
+.card-avaliacoes:hover{
+    box-shadow: 0 16px 38px rgba(232, 93, 4, 0.45);
+    transform: translateY(-4px);
+    border: 1px solid #ff6d00;
+}
+
+.imagem-gulosa {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.card-avaliacoes img {
+    width: 72px;
+    height: 72px;
+    margin: 0;
+    border-radius: 50%;
+    border: 3px solid #ff9e00;
+    object-fit: cover;
+}
+
+.card-avaliacoes h1 {
+    color: #ff9e00;
+    margin: 0;
+    font-size: 1.4rem;
+    text-align: left;
+}
+
+.card-avaliacoes h2,
+.card-sobrepostas h2 {
+    font-family: 'Montserrat', sans-serif;
+    text-transform: none;
+    letter-spacing: normal;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.55;
+    color: #F5F3F0;
+    text-align: left;
+    margin: 0;
+}
+
+.sobrepostas {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.card-sobrepostas {
+    background: linear-gradient(to left, #1A120E, #0f0a08);
+    border-radius: 14px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: transform 0.8s, box-shadow 0.5s ease ;
+}
+
+.card-sobrepostas:hover{
+    box-shadow: 0 16px 38px rgba(232, 93, 4, 0.45);
+    transform: translateY(-4px);
+    border: 1px solid #ff6d00;
+}
+
+
+.card-sobrepostas img {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    border: 2px solid #E85D04;
+    object-fit: cover;
+}
+
+.card-sobrepostas h1 {
+    color: #ff9e00;
+    font-size: 1.1rem;
+    text-align: left;
+    margin: 0;
+}
+
+@media (max-width: 850px) {
+    .avaliacoes-gulosas {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* === FOOTER / RODAPÉ === */
+.rodape {
+    position: relative;
+    z-index: 3;
+    background: linear-gradient(to bottom, #140e0b, #0D0A09);
+    border-top: 2px solid #E85D04;
+    color: #F5F3F0;
+    padding-top: 60px;
+}
+
+.rodape-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px 50px;
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr 1.1fr 1.1fr;
+    gap: 40px;
+}
+
+.rodape-logo {
+    font-size: 2rem;
+    color: #E85D04;
+    margin-bottom: 14px;
+}
+
+.rodape-marca p {
+    color: #B8ACA6;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.rodape-redes {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.rodape-redes a {
+    padding: 8px 14px;
+    border: 1px solid #3E2A21;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #F5F3F0;
+    transition: all 0.3s ease;
+}
+
+.rodape-redes a:hover {
+    background-color: #E85D04;
+    border-color: #ff9e00;
+    transform: translateY(-2px);
+}
+
+.rodape-coluna h3 {
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 1.25rem;
+    color: #ffb703;
+    margin-bottom: 18px;
+}
+
+.rodape-coluna ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.rodape-coluna ul li,
+.rodape-coluna ul li a {
+    color: #B8ACA6;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+.rodape-coluna ul li a:hover {
+    color: #E85D04;
+    padding-left: 5px;
+}
+
+.rodape-info span {
+    color: #F5F3F0;
+    font-weight: 600;
+}
+
+.rodape-cta {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 10px 20px;
+    background-color: #E85D04;
+    color: #F5F3F0;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.rodape-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(232, 93, 4, 0.45);
+}
+
+.rodape-base {
+    background-color: #080605;
+    border-top: 1px solid #231914;
+    text-align: center;
+    padding: 18px 20px;
+    color: #B8ACA6;
+    font-size: 0.85rem;
+}
+
+@media (max-width: 900px) {
+    .rodape-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .rodape-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+
+
