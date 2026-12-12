@@ -42,36 +42,36 @@
         </div>
 
         <div class="chefes">
-            <div class="chefe-titulo">
+            <div class="chefe-titulo revelar">
             <h1 class="chefes-h1">Melhores chefes do municipio</h1>
             </div>
 
             <div class="chefe-card">
 
-                <article class="card">
+                <article class="card revelar atraso-1">
                     <img src="cozinheiro.jpg" alt="foto do churrasqueiro">
                     <h1 class="card-titulo">Apolinário</h1>
-                    <p class="card-p">Um cara muito gente boa e otimo cozinhero.</p>
+                    <p class="card-p">Sabe o ponto exato da carne e não deixa ninguém sem prato cheio.</p>
                 </article>
 
-                <article class="card">
+                <article class="card revelar atraso-2">
                     <img src="cozinheiro 1.jpg" alt="foto do churrasqueiro 1">
                     <h1 class="card-titulo">Epaminondas</h1>
-                    <p class="card-p">Um grande churrasqueiro e pai de familia.</p>
+                    <p class="card-p">Respeita o tempo da brasa e entrega carne macia do começo ao fim.</p>
                 </article>
 
-                 <article class="card">
+                 <article class="card revelar atraso-3">
                     <img src="cozinheiro 2.jpg" alt="foto do churrasqueiro">
                     <h1 class="card-titulo">Nicodemos</h1>
-                    <p class="card-p">Extremamente hábil na arte do churrasco.</p>
+                    <p class="card-p">É daqueles que entendem o calor da grelha sem precisar de pressa.</p>
                 </article>
             </div>
 
                 <div class="amostras">
-                    <h1>CHAMOU NA BRASA?</h1>
-                    <h2>Destaques da casa</h2>
+                    <h1 class="revelar">CHAMOU NA BRASA?</h1>
+                    <h2 class="revelar">Destaques da casa</h2>
                     <div class="destaques">
-                        <article class="card-destaques">
+                        <article class="card-destaques revelar atraso-1">
                             <img src="https://i.pinimg.com/736x/bd/9d/66/bd9d6666f6b8d7e67be2d8ccce89189f.jpg" alt="Picanha ao alho">
                             <div class="destaques-title">
                                 <h3>Picanha ao alho</h3>
@@ -80,7 +80,7 @@
                               <p>Suculenta, selada na brasa e coberta com alho dourado na medida certa.</p>
                         </article>
 
-                         <article class="card-destaques">
+                         <article class="card-destaques revelar atraso-2">
                             <img src="https://th.bing.com/th/id/R.f0f9e0177fbe31402d63c1b085f2c36c?rik=KA7tAMf0hWSyWQ&riu=http%3a%2f%2fchurrascoeciarj.com%2fcontent%2fuploads%2f2018%2f06%2falcatra-1.jpg&ehk=WXNhcbHZxfgFJUUYWiXHSdzE5j%2f7HtfrAZfs%2bT1si1I%3d&risl=&pid=ImgRaw&r=0" alt="Alcatra tradicional">
                                 
                             <div class="destaques-title">
@@ -90,7 +90,7 @@
                               <p>Corte macio e cheio de sabor, preparado no fogo para dividir com a galera.</p>
                         </article>
 
-                         <article class="card-destaques">
+                         <article class="card-destaques revelar atraso-3">
                             <img src="https://gowhere.com.br/wp-content/uploads/2024/01/7W8A9018-FINAL_%C2%A9PicTaste-scaled.jpg" alt="Fraldinha">
                             <div class="destaques-title">
                                 <h3>Fraldinha</h3>
@@ -108,11 +108,11 @@
                 </div>
 
             <div class="avaliacoes">
-                <div class="titulo-avaliações">
+                <div class="titulo-avaliações revelar">
                     <h1>As melhores avaliações do Brasil</h1>
                 </div>
                 <div class="avaliacoes-gulosas">
-                    <article class="card-avaliacoes">
+                    <article class="card-avaliacoes revelar atraso-1">
                         <div class="imagem-gulosa">
                         <img src="foto de perfil 1.jpg" alt="foto de perfil">
                         <h1>★★★★★</h1>
@@ -121,12 +121,12 @@
                     </article>
 
                     <div class="sobrepostas">
-                    <article class="card-sobrepostas">
+                    <article class="card-sobrepostas revelar atraso-2">
                         <img src="foto de perfil.jpg" alt="foto de perfil">
                         <h1>★★★★★</h1>
                         <h2>Com toda a certeza o melhor da cidade a muitos anos !!!!</h2>
                     </article>
-                    <article class="card-sobrepostas">
+                    <article class="card-sobrepostas revelar atraso-3">
                         <img src="foto de perfil 2.jpg" alt="foto de perfil">
                         <h1>★★★★★</h1>
                         <h2>Um dos melhores lugares pra almoçar em Confresa. Dou um destaque pras opções de salada. Muita coisa gostosa e variada.</h2>
@@ -185,8 +185,40 @@
         </div>
     </footer>
 
-    
+   <div class="reserva" id="modalReserva" aria-hidden="true">
+    <article class="box-reserva">
+        <form id="formReserva" class="form-reserva">
+            <label>
+                <span>Nome completo</span>
+                <input type="text" name="nome" placeholder="Seu nome" required>
+            </label>
+
+            <label>
+                <span>Telefone / WhatsApp</span>
+                <input type="tel" name="telefone" placeholder="(66) 99999-9999" required>
+            </label>
+
+            <div class="pessoas-hora">
+                <label>
+                    <span>Pessoas</span>
+                    <select name="pessoas">
+                        <option value="2">2 pessoas</option>
+                        <option value="4" selected>4 pessoas</option>
+                        <option value="6">6 pessoas</option>
+                    </select>
+                </label>
+
+                <label>
+                    <span>Horário</span>
+                    <input type="time" name="horario" value="19:30" required>
+                </label>
+            </div>
+
+            <button type="submit">Confirmar reserva</button>
+        </form>
+    </article>
+</div>
+
+    <script src="script.js"></script>
 </body>
 </html>
-
-★★★★★
